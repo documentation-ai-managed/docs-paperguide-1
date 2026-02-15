@@ -1,0 +1,134 @@
+---
+title: Core Features Guide
+description: Learn how to use Paperguide's essential tools for literature review, AI writing assistance, and reference management to enhance your research process.
+---
+
+## Overview
+
+Paperguide provides powerful AI-driven tools to streamline your research workflow. You discover relevant papers with AI search, analyze them through assisted literature reviews, draft documents using the AI writer, and organize references efficiently. These core features integrate seamlessly to support academic and professional research.
+
+<Columns cols={2}>
+  <Card title="AI Search" icon="search" href="#ai-search">
+    Find research papers instantly with intelligent queries.
+  </Card>
+  <Card title="Literature Review" icon="book-open" href="#literature-review">
+    Generate summaries and insights automatically.
+  </Card>
+  <Card title="AI Writer" icon="edit-3" href="#ai-writer">
+    Draft sections, abstracts, and full papers with AI assistance.
+  </Card>
+  <Card title="Reference Manager" icon="file-text" href="#reference-manager">
+    Collect, organize, and export citations effortlessly.
+  </Card>
+</Columns>
+
+## Discover Papers with AI Search
+
+Use AI search to find high-quality research papers tailored to your query. Enter natural language questions like "recent advances in machine learning for drug discovery" to get curated results.
+
+<Steps>
+  <Step title="Enter Your Query" icon="search">
+    Type a descriptive query in the search bar.
+
+    ```
+    AI applications in clinical trials
+    ```
+  </Step>
+  <Step title="Refine Results" icon="filter">
+    Apply filters for publication date, authors, or journals.
+  </Step>
+  <Step title="Save Papers" icon="bookmark">
+    Click the bookmark icon to add papers to your library.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Combine keywords with operators like `{AND}`, `{OR}` for precise results, e.g., `AI {AND} genomics`.
+</Callout>
+
+```mermaid
+graph LR
+    A[Query Input] --> B[AI Processing]
+    B --> C[Paper Results]
+    C --> D[Filters & Saves]
+```
+
+## Conduct AI-Assisted Literature Reviews
+
+Generate comprehensive literature reviews by uploading or selecting papers. Paperguide analyzes content, identifies themes, and creates structured summaries.
+
+<Tabs>
+  <Tab title="Academic Research" icon="graduation-cap">
+    Focus on theoretical gaps and methodologies.
+
+    <Expandable title="Advanced Analysis Options">
+      Enable theme extraction and citation networks for deeper insights.
+    </Expandable>
+  </Tab>
+  <Tab title="Professional Use" icon="briefcase">
+    Prioritize practical applications and industry trends.
+
+    Review generated outlines before exporting to Word or LaTeX.
+  </Tab>
+</Tabs>
+
+## Leverage the AI Writer
+
+Draft research documents quickly. Provide prompts like "Write an abstract on quantum computing security" to generate polished text.
+
+<CodeGroup tabs="Prompt Examples">
+  ```text
+  Summarize key findings from these 5 papers on climate modeling.
+  ```
+  ```text
+  Generate introduction section for a review on neural networks in healthcare.
+  ```
+</CodeGroup>
+
+<Callout kind="info">
+  Review and edit AI-generated content to ensure accuracy and your voice.
+</Callout>
+
+## Organize References with the Manager
+
+Build and manage your reference library effortlessly. Import from PDFs, RIS files, or direct from searches.
+
+<Steps>
+  <Step title="Import References" icon="upload">
+    Drag and drop PDFs or paste DOIs.
+  </Step>
+  <Step title="Tag and Group" icon="tag">
+    Add tags like `machine-learning` or create collections.
+  </Step>
+  <Step title="Export Citations" icon="download">
+    Export in BibTeX, APA, or MLA formats.
+  </Step>
+</Steps>
+
+Example BibTeX export:
+
+````bibtex
+@article{example2023,
+  title={AI in Research},
+  author={Doe, John},
+  journal={Journal of AI},
+  year={2023}
+}
+````
+
+## Use Cases for Research
+
+<Columns cols={2}>
+  <Card title="Academic Literature Reviews" icon="book-open" horizontal>
+    Students and faculty accelerate thesis writing.
+  </Card>
+  <Card title="Drug Discovery" icon="flask" horizontal>
+    Scientists analyze preclinical papers rapidly.
+  </Card>
+</Columns>
+
+<Expandable title="Explore Integrations" default-open="false">
+  Connect with tools like Zotero or Overleaf for seamless workflows.
+</Expandable>
+
+Start with [quickstart](/quickstart) for hands-on setup, or dive into [authentication](/authentication) for team access.

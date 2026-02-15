@@ -1,0 +1,106 @@
+---
+title: Changelog
+description: Review the version history of Paperguide, including recent updates, new features, and improvements.
+---
+
+## Recent Updates
+
+<Callout kind="info">
+  Paperguide releases updates regularly to enhance AI-powered research capabilities. Check this page for the latest features, improvements, and fixes. Enable auto-updates in your account settings to stay current.
+</Callout>
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
+## New Features
+
+- Added AI Writer export to multiple formats including PDF, DOCX, and LaTeX for seamless academic workflows.
+- Introduced collaborative literature review sessions with real-time annotations and sharing.
+
+## Improvements
+
+- Enhanced AI Search with semantic query expansion for better paper discovery.
+- Optimized Reference Manager performance, reducing load times by `>40%`.
+
+## Bug Fixes
+
+- Fixed intermittent failures in Deep Research paper summarization.
+- Resolved sync issues across devices in the Reference Manager.
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "bugfix"]}>
+## New Features
+
+- Launched Literature Review AI analyzer with automated gap identification.
+- Integrated one-click citation generation for over 10,000 journal styles.
+
+## Improvements
+
+- Upgraded AI models for more accurate relevance scoring in search results.
+
+## Bug Fixes
+
+- Corrected export errors when handling large reference libraries.
+- Patched UI glitches in the mobile-responsive dashboard.
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["feature", "breaking"]}>
+## New Features
+
+- Core AI Search with natural language queries for research papers.
+- Reference Manager with auto-import from DOIs and PubMed.
+- Basic Literature Review tools and AI Writer assistant.
+
+## Breaking Changes
+
+- Updated authentication flow; migrate by resetting your API tokens.
+
+## Bug Fixes
+
+- Initial stability improvements for high-volume searches.
+</Update>
+
+## Update Summary
+
+| Version | Date       | Key Changes                  | Tags                  |
+|---------|------------|------------------------------|-----------------------|
+| v1.2.0  | 2024-10-15 | AI Writer exports, collaboration | feature, improvement |
+| v1.1.0  | 2024-09-20 | Literature analyzer, citations  | feature, bugfix     |
+| v1.0.0  | 2024-08-10 | Initial release               | feature, breaking    |
+
+## Upcoming Roadmap
+
+<Columns cols={3}>
+  <Card title="v1.3.0" icon="zap" href="#">
+    Advanced multimodal search (papers + figures + data).
+  </Card>
+  <Card title="v1.4.0" icon="shield" href="#">
+    Enterprise security features and team workspaces.
+  </Card>
+  <Card title="v2.0.0" icon="rocket" href="#">
+    Full systematic review automation with meta-analysis.
+  </Card>
+</Columns>
+
+<ExpandableGroup>
+  <Expandable title="Detailed v1.3.0 Plans" default-open="true">
+    Focus on integrating visual paper analysis. Expect beta access in November.
+
+    - Figure extraction and explanation.
+    - Cross-paper comparison charts.
+  </Expandable>
+  <Expandable title="Migration Guide for Breaking Changes">
+    For v1.0.0 auth updates:
+
+````javascript
+// Old way
+const auth = await login('old-token');
+
+// New way
+const auth = await login({ token: 'YOUR_NEW_TOKEN' });
+````
+
+  </Expandable>
+</ExpandableGroup>
+
+<Callout kind="tip">
+  Suggest features or report issues via the feedback form in your dashboard. Follow us on social media for beta announcements.
+</Callout>
